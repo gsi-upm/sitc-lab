@@ -1,0 +1,6 @@
+# Advisory for crawlers when this file is served at the hostname root.
+# GitHub Pages project sites serve this file under /sitc-lab/; crawlers normally
+# consult https://gsi-upm.github.io/robots.txt instead. HTML pages also carry
+# page-level robots directives.
+User-agent: *
+Disallow: /sitc-lab/
