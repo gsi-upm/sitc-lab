@@ -74,3 +74,5 @@
 
 .filter-motion-setting .filter-motion{grid-template-columns:minmax(0,1fr) 189px}.filter-manual-group{display:flex;align-items:flex-start;gap:7px}.filter-move-label{font-size:12px;font-weight:700;color:#18365d;white-space:nowrap;line-height:39px}.filter-motion-setting .direction-pad{flex:none}
 @media(max-width:600px){.filter-motion-setting .filter-motion{grid-template-columns:1fr}.filter-manual-group{margin-top:5px}}
+
+.cnn-visual .click-hint{margin:8px auto 0;max-width:185px;line-height:1.35}
