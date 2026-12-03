@@ -76,3 +76,4 @@
 @media(max-width:600px){.filter-motion-setting .filter-motion{grid-template-columns:1fr}.filter-manual-group{margin-top:5px}}
 
 .cnn-visual .click-hint{margin:8px auto 0;max-width:185px;line-height:1.35}
+.cnn-visual{align-items:start}.cnn-visual .cnn-arrow{padding-top:55px}
